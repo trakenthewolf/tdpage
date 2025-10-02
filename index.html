@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrakenTD - Streamer de EVE Online y Ciberseguridad</title>
+    <meta name="description" content="Canal de TrakenTD/TDWOLF: Streaming de EVE Online, sesiones de estudio en vivo y proyectos de ciberseguridad. Únete a la comunidad.">
+    <meta name="keywords" content="TrakenTD, TDWOLF, EVE Online, streaming, ciberseguridad, hacking ético, Codemach">
+    <meta property="og:title" content="TrakenTD - Streamer de EVE Online y Ciberseguridad">
+    <meta property="og:description" content="Canal de TrakenTD/TDWOLF: Streaming de EVE Online, sesiones de estudio en vivo y proyectos de ciberseguridad.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trakentd.com">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="https://embed.twitch.tv/embed/v1.js"></script>
+</head>
+<body>
+    <!-- Pantalla de carga con video -->
+    <div id="loading-screen">
+        <video id="loading-video" autoplay muted>
+            <source src="T1FINAL.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5.
+        </video>
+        <div class="loading-overlay">
+            <div class="loading-content">
+               
+                
+            </div>
+        </div>
+    </div>
+
+    <!-- Efectos de partículas y luz -->
+    <div id="particles-js"></div>
+    <div class="light-effect"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+               
+                <span>TrakenTD</span>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Abrir menú">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Inicio</a></li>
+                    <li><a href="#about" class="nav-link">Acerca</a></li>
+                    <li><a href="#schedule" class="nav-link">Horario</a></li>
+                    <li><a href="#clips" class="nav-link">Clips</a></li>
+                    <li><a href="#hacking" class="nav-link">Hacking</a></li>
+                    <li><a href="#support" class="nav-link">Donar</a></li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <a href="https://www.twitch.tv/trakentd" target="_blank" class="btn btn-live">
+                <i class="fas fa-broadcast-tower"></i> Ver en vivo
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">TrakenTD</h1>
+                <h2 class="hero-subtitle">Streamer</h2>
+                <p class="hero-text">Gameplay, sesiones de estudio</p>
+                <a href="https://www.twitch.tv/trakentd" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-twitch"></i> Ver en vivo
+                </a>
+            </div>
+            <div class="hero-badges">
+                <div class="badge-carousel">
+                    <div class="badge active">
+                        <img src="CODEMACH.png" alt="Codemach Logo" class="badge-img">
+                        <span>Hacking</span>
+                    </div>
+                    <div class="badge">
+                        <img src="TDHACK.png" alt="TDWOLF Logo" class="badge-img">
+                        <span>Estudio</span>
+                    </div>
+                    <div class="badge">
+                        <img src="LOGOEVE.png" alt="EVE Online Logo" class="badge-img">
+                        <span>EVE Online</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Acerca de mí</h2>
+            <div class="about-card">
+                <div class="about-image">
+                    <div class="glitch-container">
+                        <div class="glitch-effect"></div>
+                        <div class="glitch-text">TD</div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-name">TrakenTD (TDWOLF)</h3>
+                    <p class="about-text">
+                        Soy TrakenTD (TDWOLF). Stream de EVE Online, sesiones de estudio en vivo y proyectos de ciberseguridad bajo el nombre Codemach. Sígueme en Twitch para partidas, charlas técnicas y lab en vivo.
+                    </p>
+                    <div class="about-buttons">
+                        <a href="https://www.twitch.tv/trakentd" target="_blank" class="btn btn-twitch">
+                            <i class="fab fa-twitch"></i> Twitch
+                        </a>
+                        <a href="https://www.youtube.com/@tdwolf1017" target="_blank" class="btn btn-youtube">
+                            <i class="fab fa-youtube"></i> YouTube
+                        </a>
+                        <a href="https://discord.gg/rSSQ5pYC" target="_blank" class="btn btn-discord">
+                            <i class="fab fa-discord"></i> Discord
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule">
+        <div class="container">
+            <h2 class="section-title">Horario de Stream</h2>
+            <div class="schedule-card">
+                <div class="schedule-info">
+                    <div class="schedule-days">
+                        <h3>Lunes a Viernes</h3>
+                        <p>Streaming en vivo</p>
+                    </div>
+                    <div class="schedule-timezone">
+                        <ul class="timezone-list">
+                            <li><i class="fas fa-clock"></i> Argentina (GMT-3) → 23:30 hs</li>
+                            <li><i class="fas fa-clock"></i> Uruguay (GMT-3) → 23:30 hs</li>
+                            <li><i class="fas fa-clock"></i> Chile (GMT-4) → 22:30 hs</li>
+                            <li><i class="fas fa-clock"></i> México (GMT-6 / CDMX) → 20:30 hs</li>
+                            <li><i class="fas fa-clock"></i> España (GMT+2 / Madrid) → 04:30 hs</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="https://www.twitch.tv/trakentd" class="btn btn-calendar">
+                    <i class="fab fa-twitch"></i> Sígueme en Twitch
+                </a>
+            </div>
+            <div class="schedule-note">
+                <p>* El horario puede variar según eventos especiales o torneos de EVE Online</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Destacados Section -->
+    <section id="videos" class="videos-destacados">
+        <div class="container">
+            <h2 class="section-title">Videos Destacados</h2>
+            <div class="videos-container">
+
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/Qh2kAm9nxHM" title="Capitulo 2 - Drone horde-'Hombre de negocios'-Eve online español" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Capitulo 2 - Drone horde-"Hombre de negocios"</h3>
+                        <p class="video-description">Eve online español</p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/XKbJ_Wpvljg" title="Capitulo 2 -Sitios de Combate - Drone Horde en español" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Capitulo 2 -Sitios de Combate - Drone Horde</h3>
+                        <p class="video-description">Eve online español</p>
+                    </div>
+                </div>
+                
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/_UxoRp-gm58" title="Alpha / Drone horde /Guía Sitio de combate / Combat site/ Eve online en español" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">Alpha / Drone horde /Guía Sitio de combate</h3>
+                        <p class="video-description">Eve online en español</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hacking Projects Section -->
+    <section id="hacking" class="hacking">
+        <div class="container">
+            <h2 class="section-title">Proyectos de Hacking</h2>
+            <div class="project-card codemach">
+                <div class="project-logo">
+                    <img src="CODEMACH.png" alt="Codemach Logo" class="project-img" loading="lazy" width="200" height="200">
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Codemach</h3>
+                    <p class="project-text">
+                        Codemach — proyectos de ciberseguridad y herramientas open-source. Desarrollo de soluciones para pentesting, análisis forense y seguridad de aplicaciones web.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://github.com/trakenthewolf" target="_blank" class="btn btn-github">
+                    <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://webmach.com.ar/" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-globe"></i> Sitio Web
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Section -->
+    <section id="study" class="study">
+        <div class="container">
+            <h2 class="section-title">Stream de Estudio</h2>
+            <div class="study-card">
+                <div class="study-logo">
+                    <img src="TDHACK.png" alt="TDWOLF Logo" class="study-img">
+                </div>
+                <div class="study-content">
+                    <h3 class="study-title">TDWOLF</h3>
+                    <p class="study-text">
+                        Stream de estudio: programación, CTFs y pentesting. Acompáñame en sesiones en vivo mientras resuelvo desafíos, aprendo nuevas tecnologías y comparto conocimientos sobre ciberseguridad.
+                    </p>
+                    <a href="https://kick.com/trakentd" target="_blank" class="btn btn-kick">
+                        <i class="fas fa-broadcast-tower"></i> Ver en Kick
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVE Online Section -->
+    <section id="eve" class="eve">
+        <div class="container">
+            <h2 class="section-title">EVE Online</h2>
+            <div class="eve-banner">
+                <img src="./eveespañol.jpg" alt="Personaje EVE Online" class="eve-character">
+            </div>
+            <div class="eve-card">
+                <div class="eve-logo">
+                    <img src="./personajeeve.jpeg" alt="EVE Online Logo" class="eve-img">
+                </div>
+                <div class="eve-content">
+                    <h3 class="eve-title">Piloto en New Eden</h3>
+                    <p class="eve-text">
+                        Piloto Caldari especializado en PVP y operaciones de flota. Contenido regular de misiones, exploración y combates. Transmisiones de grandes batallas, tutoriales para nuevos jugadores y eventos especiales.
+                    </p>
+                    <div class="eve-stats">
+                        <div class="stat">
+                            <span class="stat-value">2018</span>
+                            <span class="stat-label">Desde</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">Caldari</span>
+                            <span class="stat-label">Facción</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">PVP/Fleet</span>
+                            <span class="stat-label">Especialidad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support">
+        <div class="container">
+            <h2 class="section-title">Apoya el Stream</h2>
+            <p class="support-text">Tu apoyo ayuda a mejorar la calidad del contenido y adquirir mejor equipamiento</p>
+            <div class="support-options">
+                <div class="support-card">
+                    <div class="support-icon">
+                        <i class="fab fa-twitch"></i>
+                    </div>
+                    <h3 class="support-title">Suscripción Twitch</h3>
+                    <p class="support-description">
+                        Suscríbete al canal para obtener emotes exclusivos y beneficios adicionales
+                    </p>
+                    <a href="https://www.twitch.tv/trakentd" target="_blank" class="btn btn-twitch">
+                        Suscribirse
+                    </a>
+                </div>
+                <div class="support-card">
+                    <div class="support-icon">
+                        <i class="fas fa-donate"></i>
+                    </div>
+                    <h3 class="support-title">Donación StreamLabs</h3>
+                    <p class="support-description">
+                        Realiza una donación única para apoyar el canal
+                    </p>
+                    <a href="https://streamlabs.com/trakentd/tip" target="_blank" class="btn btn-streamlabs">
+                        Donar
+                    </a>
+                    <button class="btn-copy" data-clipboard="https://streamlabs.com/trakentd/tip">
+                        <i class="fas fa-copy"></i> Copiar link
+                    </button>
+                </div>
+            </div>
+            <div class="support-goal">
+                <h3 class="goal-title">Meta actual: Mejor equipamiento / server</h3>
+                <div class="goal-progress">
+                    <div class="progress-bar" style="width: 0%"></div>
+                </div>
+                <div class="goal-stats">
+                    <span class="goal-current">$0</span>
+                    <span class="goal-target">$650</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                        
+                    <div class="info-item">
+                        <i class="fab fa-discord"></i>
+                        <p>Discord: maxi_82425</p>
+                    </div>
+                    <div class="contact-unique">
+                        <h3>Sígueme en mis redes</h3>
+                        <div class="unique-links">
+                            <a href="https://www.twitch.tv/trakentd" target="_blank" class="unique-link twitch-link">
+                                <i class="fab fa-twitch"></i>
+                                <span>Twitch Live</span>
+                            </a>
+                            <a href="https://github.com/trakenthewolf" target="_blank" class="unique-link github-link">
+                                <i class="fab fa-github"></i>
+                                <span>Proyectos</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="correo electronico" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="mensaje" rows="5" required></textarea>
+                    </div>
+                    <!-- Campo oculto para detección de spam -->
+                    <div class="form-group" style="display:none">
+                        <input type="text" id="website" name="website">
+                    </div>
+                    <div class="form-response" id="formResponse"></div>
+                    <button type="submit" class="btn btn-submit">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    
+                    <span>TrakenTD</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Inicio</a>
+                    <a href="#about">Acerca</a>
+                    <a href="#schedule">Horario</a>
+                    <a href="#clips">Clips</a>
+                    <a href="#hacking">Hacking</a>
+                    <a href="#support">Donar</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+                <div class="footer-legal">
+                    <p>&copy; 2023 TrakenTD. Todos los derechos reservados.</p>
+                    <a href="#" class="privacy-link">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Clip Modal -->
+    <div class="modal" id="clipModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <div id="clipPlayer"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.magicloop.io/magicloop.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
